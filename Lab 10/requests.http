@@ -1,0 +1,35 @@
+### 0. Health check
+GET http://localhost:5000/api/health
+
+### 1. Create
+POST http://localhost:5000/courses
+Content-Type: application/json
+
+{
+  "title": "Node.js Basics",
+  "description": "Backend from zero",
+  "instructor": "Sara Ali",
+  "price": 200,
+  "category": "Web Development"
+}
+
+### 2. Read all (copy an _id from the response)
+GET http://localhost:5000/courses
+
+### 3. Read one
+GET http://localhost:5000/courses/PASTE_ID
+
+### 4. Update
+PUT http://localhost:5000/courses/PASTE_ID
+Content-Type: application/json
+
+{ "price": 150 }
+
+### 5. Delete
+DELETE http://localhost:5000/courses/PASTE_ID
+
+### 6. Should fail with 400 (missing fields)
+POST http://localhost:5000/courses
+Content-Type: application/json
+
+{ "title": "Incomplete" }

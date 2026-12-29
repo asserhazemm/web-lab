@@ -1,0 +1,25 @@
+{
+  "name": "course-api",
+  "version": "1.0.0",
+  "description": "CSE343 Lab 10 - Dockerized Course Management API with CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --env-file=.env server.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "Asser Hazem Emam",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.7"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0",
+    "supertest": "^7.1.4"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}

@@ -1,0 +1,29 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: lab10-mongo
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  api:
+    build: .
+    container_name: lab10-api
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+      MONGO_URI: mongodb://mongo:27017/course-api
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo-data:

@@ -1,2 +1,7 @@
 node_modules/
 Lab2_Web_Dev/
+.env
+coverage/
+Lab 10/screenshots/
+Lab 10/Lab10_Report.docx
+Lab 10/Lab10_Report.pdf

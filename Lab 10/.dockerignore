@@ -1,0 +1,13 @@
+node_modules
+npm-debug.log*
+.env
+.git
+.github
+coverage
+tests
+screenshots
+Lab10_Report.docx
+Lab10_Report.pdf
+README.md
+requests.http
+compose.yaml
