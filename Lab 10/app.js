@@ -7,7 +7,7 @@ app.use(express.json());
 
 // Health endpoint used by Docker, Railway and the CI test
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok' });
+  res.json({ status: 'broken' });
 });
 
 // Course endpoints (same API as Lab 9)
