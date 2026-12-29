@@ -1,7 +1,9 @@
 const express = require('express');
 const courseRouter = require('./routes/courseRouter');
+const cors = require('cors');
 
 const app = express();
+app.use(cors({ origin: process.env.CLIENT_URL }));
 
 app.use(express.json());
 
